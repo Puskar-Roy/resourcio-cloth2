@@ -1,0 +1,247 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Resourcio Design System - Traditional elegance meets modern web design */
+
+@layer base {
+  :root {
+    /* Core Brand Colors */
+    --background: 48 20% 97%; /* Soft cream */
+    --foreground: 200 15% 20%; /* Charcoal gray */
+
+    --card: 48 25% 98%; /* Warm cream card */
+    --card-foreground: 200 15% 20%;
+
+    --popover: 48 25% 98%;
+    --popover-foreground: 200 15% 20%;
+
+    /* Brand Primary - Deep Maroon */
+    --primary: 345 75% 25%; /* Deep maroon */
+    --primary-foreground: 48 25% 98%;
+
+    /* Secondary - Dusty Rose */
+    --secondary: 35 35% 70%; /* Dusty rose */
+    --secondary-foreground: 200 15% 20%;
+
+    /* Muted - Warm Beige */
+    --muted: 45 20% 94%; /* Warm beige */
+    --muted-foreground: 200 15% 45%;
+
+    /* Accent - Muted Gold */
+    --accent: 45 65% 55%; /* Muted gold */
+    --accent-foreground: 200 15% 20%;
+
+    /* Success - Forest Green */
+    --success: 120 50% 35%; /* Forest green */
+    --success-foreground: 48 25% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 48 25% 98%;
+
+    --border: 45 20% 88%;
+    --input: 45 20% 88%;
+    --ring: 345 75% 25%;
+
+    --radius: 0.75rem;
+
+    /* Custom Brand Gradients */
+    --gradient-warm: linear-gradient(135deg, hsl(48 25% 97%), hsl(45 20% 94%));
+    --gradient-brand: linear-gradient(
+      135deg,
+      hsl(345 75% 25%),
+      hsl(35 35% 70%)
+    );
+    --gradient-gold: linear-gradient(135deg, hsl(45 65% 55%), hsl(45 65% 45%));
+
+    /* Elegant Shadows */
+    --shadow-soft: 0 4px 12px hsla(345 75% 25% / 0.08);
+    --shadow-medium: 0 8px 24px hsla(345 75% 25% / 0.12);
+    --shadow-strong: 0 16px 48px hsla(345 75% 25% / 0.16);
+
+    /* Smooth Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+/* Custom Typography and Utility Classes */
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  .font-display {
+    font-family: "Playfair Display", serif;
+  }
+
+  .font-script {
+    font-family: "Dancing Script", cursive;
+  }
+
+  /* Elegant patterns and textures */
+  .pattern-dots {
+    background-image: radial-gradient(
+      circle,
+      hsl(345 75% 25% / 0.05) 1px,
+      transparent 1px
+    );
+    background-size: 20px 20px;
+  }
+
+  .pattern-floral {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23800020' fill-opacity='0.03'%3E%3Cpath d='M30 30c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10zm10 0c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  /* Smooth animations */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.5s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Custom button styles */
+  .btn-gradient {
+    background: var(--gradient-brand);
+    color: hsl(var(--primary-foreground));
+    transition: var(--transition-smooth);
+  }
+
+  .btn-gradient:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-2px);
+  }
+
+  .btn-gold {
+    background: var(--gradient-gold);
+    color: hsl(var(--foreground));
+    transition: var(--transition-smooth);
+  }
+
+  .btn-gold:hover {
+    box-shadow: var(--shadow-soft);
+    transform: translateY(-1px);
+  }
+
+  /* Glass morphism effect */
+  .glass {
+    background: hsla(48 25% 98% / 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid hsla(345 75% 25% / 0.1);
+  }
+
+  /* Product card hover effects */
+  .product-card {
+    transition: var(--transition-smooth);
+  }
+
+  .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-strong);
+  }
+
+  /* Whatsapp green color */
+  .whatsapp-green {
+    background-color: #25d366;
+    color: white;
+  }
+
+  .whatsapp-green:hover {
+    background-color: #128c7e;
+  }
+}
